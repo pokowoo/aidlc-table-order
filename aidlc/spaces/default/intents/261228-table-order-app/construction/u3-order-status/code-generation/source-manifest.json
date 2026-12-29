@@ -1,0 +1,17 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-order-status",
+  "version": 1,
+  "writes": [
+    { "path": "server/src/app.ts" },
+    { "path": "server/src/repository.ts" },
+    { "path": "server/src/statusChange.ts" },
+    { "path": "server/tests/status.api.test.ts" },
+    { "path": "server/tests/status.repository.test.ts" },
+    { "path": "web/src/api.ts" },
+    { "path": "web/src/components/OrderRow.tsx" },
+    { "path": "web/src/format.ts" },
+    { "path": "web/src/pages/AdminPage.tsx" },
+    { "path": "web/src/styles.css" }
+  ]
+}

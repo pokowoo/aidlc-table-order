@@ -1,0 +1,22 @@
+{
+  "stage": "functional-design",
+  "unit": "u2-cart-order",
+  "upstream_ids": ["FR3.6","FR4.1","FR4.2","FR4.3","FR4.4","FR4.5","FR4.6","FR4.7","FR4.8"],
+  "coverage": [
+    { "id": "FR3.6", "status": "OK", "target": "BR12.1" },
+    { "id": "FR4.1", "status": "OK", "target": "BR10.1, BR10.2" },
+    { "id": "FR4.2", "status": "OK", "target": "BR10.1, BR10.2, BR10.3" },
+    { "id": "FR4.3", "status": "OK", "target": "BR10.5" },
+    { "id": "FR4.4", "status": "OK", "target": "BR11.1, BR11.2" },
+    { "id": "FR4.5", "status": "OK", "target": "BR11.3" },
+    { "id": "FR4.6", "status": "OK", "target": "BR10.3, BR10.4" },
+    { "id": "FR4.7", "status": "OK", "target": "BR11.4" },
+    { "id": "FR4.8", "status": "OK", "target": "BR10.6" }
+  ],
+  "reverse": [
+    { "id": "BR3.1", "status": "N/A", "target": "U1 rule u1-single-order, referenced only" },
+    { "id": "BR5.2", "status": "N/A", "target": "U1 rule u1-single-order, referenced only" },
+    { "id": "BR5.3", "status": "N/A", "target": "U1 rule u1-single-order, referenced only" },
+    { "id": "BR5.4", "status": "N/A", "target": "U1 rule u1-single-order, referenced only" }
+  ]
+}

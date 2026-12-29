@@ -1,0 +1,17 @@
+{
+  "name": "table-order-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/express": "^5.0.6"
+  }
+}

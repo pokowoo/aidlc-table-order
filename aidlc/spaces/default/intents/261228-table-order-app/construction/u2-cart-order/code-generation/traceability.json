@@ -1,0 +1,31 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-cart-order",
+  "upstream_ids": ["FR3.6","FR4.1","FR4.2","FR4.3","FR4.4","FR4.5","FR4.6","FR4.7","FR4.8","BR5.2","BR5.4","BR10.1","BR10.2","BR10.3","BR10.4","BR10.5","BR3.1","BR10.6","BR11.1","BR11.2","BR11.3","BR11.4","BR5.3","BR12.1"],
+  "coverage": [
+    { "id": "FR3.6", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "FR4.1", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "FR4.2", "status": "OK", "target": "web/src/components/QuantityPicker.tsx" },
+    { "id": "FR4.3", "status": "OK", "target": "web/src/components/CartPanel.tsx" },
+    { "id": "FR4.4", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "FR4.5", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "FR4.6", "status": "OK", "target": "web/src/components/CartLineRow.tsx" },
+    { "id": "FR4.7", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "FR4.8", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR5.2", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR5.4", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR3.1", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR5.3", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR10.1", "status": "OK", "target": "web/src/components/QuantityPicker.tsx" },
+    { "id": "BR10.2", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR10.3", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR10.4", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR10.5", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR10.6", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR11.1", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "BR11.2", "status": "OK", "target": "web/src/cart.ts" },
+    { "id": "BR11.3", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "BR11.4", "status": "OK", "target": "web/src/pages/GuestPage.tsx" },
+    { "id": "BR12.1", "status": "OK", "target": "web/src/pages/GuestPage.tsx" }
+  ]
+}

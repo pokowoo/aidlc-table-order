@@ -1,0 +1,23 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-order-status",
+  "upstream_ids": ["FR6.1","FR6.2","FR6.3","BR13.1","BR13.2","BR13.3","BR13.4","BR13.5","BR13.6","BR9.1","BR14.1","BR14.2","BR6.1","BR6.2","BR14.3","BR5.3"],
+  "coverage": [
+    { "id": "FR6.1", "status": "OK", "target": "server/src/app.ts" },
+    { "id": "FR6.2", "status": "OK", "target": "server/src/statusChange.ts" },
+    { "id": "FR6.3", "status": "OK", "target": "web/src/pages/AdminPage.tsx" },
+    { "id": "BR13.1", "status": "OK", "target": "server/src/statusChange.ts" },
+    { "id": "BR13.2", "status": "OK", "target": "server/src/statusChange.ts" },
+    { "id": "BR13.3", "status": "OK", "target": "server/src/statusChange.ts" },
+    { "id": "BR13.4", "status": "OK", "target": "server/src/app.ts" },
+    { "id": "BR13.5", "status": "OK", "target": "server/src/statusChange.ts" },
+    { "id": "BR13.6", "status": "OK", "target": "server/src/repository.ts" },
+    { "id": "BR14.1", "status": "OK", "target": "web/src/components/OrderRow.tsx" },
+    { "id": "BR14.2", "status": "OK", "target": "web/src/pages/AdminPage.tsx" },
+    { "id": "BR14.3", "status": "OK", "target": "web/src/pages/AdminPage.tsx" },
+    { "id": "BR9.1", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR6.1", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR6.2", "status": "N/A", "target": "u1-single-order" },
+    { "id": "BR5.3", "status": "N/A", "target": "u1-single-order" }
+  ]
+}

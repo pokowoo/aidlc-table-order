@@ -1,0 +1,15 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-cart-order",
+  "version": 1,
+  "writes": [
+    { "path": "web/src/cart.ts" },
+    { "path": "web/src/components/CartLineRow.tsx" },
+    { "path": "web/src/components/CartPanel.tsx" },
+    { "path": "web/src/components/MenuRow.tsx" },
+    { "path": "web/src/components/QuantityPicker.tsx" },
+    { "path": "web/src/pages/GuestPage.tsx" },
+    { "path": "web/src/styles.css" },
+    { "path": "web/tests/cart.test.ts" }
+  ]
+}

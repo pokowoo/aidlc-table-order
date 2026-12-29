@@ -1,0 +1,36 @@
+{
+  "stage": "domain-design",
+  "upstream_ids": ["FR1.1","FR1.2","FR1.3","FR2.1","FR2.2","FR2.3","FR3.1","FR3.2","FR3.3","FR3.4","FR3.5","FR3.6","FR4.1","FR4.2","FR4.3","FR4.4","FR4.5","FR4.6","FR4.7","FR4.8","FR4.9","FR5.1","FR5.2","FR5.3","FR6.1","FR6.2","FR6.3"],
+  "coverage": [
+    { "id": "FR1.1", "status": "OK", "target": "MenuCatalog" },
+    { "id": "FR1.2", "status": "OK", "target": "MenuCatalog" },
+    { "id": "FR1.3", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR2.1", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR2.2", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR2.3", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR3.1", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR3.2", "status": "OK", "target": "Order" },
+    { "id": "FR3.3", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR3.4", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR3.5", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR3.6", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR4.1", "status": "OK", "target": "Cart" },
+    { "id": "FR4.2", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR4.3", "status": "OK", "target": "Cart" },
+    { "id": "FR4.4", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR4.5", "status": "OK", "target": "Cart" },
+    { "id": "FR4.6", "status": "OK", "target": "Cart" },
+    { "id": "FR4.7", "status": "OK", "target": "GuestOrderingUI" },
+    { "id": "FR4.8", "status": "OK", "target": "Cart" },
+    { "id": "FR4.9", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR5.1", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR5.2", "status": "OK", "target": "AdminOrdersUI" },
+    { "id": "FR5.3", "status": "OK", "target": "AdminOrdersUI" },
+    { "id": "FR6.1", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR6.2", "status": "OK", "target": "OrderManagement" },
+    { "id": "FR6.3", "status": "OK", "target": "AdminOrdersUI" }
+  ],
+  "reverse": [
+    { "id": "AppShell", "status": "N/A", "target": "Q2 answer in this stage: one toggle button switches guest and admin screens with no authentication (ADR-004)" }
+  ]
+}
